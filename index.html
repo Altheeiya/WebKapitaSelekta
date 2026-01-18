@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio & Kapita Selekta - Al-Fachrezi Three Aditya</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0f172a', // Slate 900
+                        secondary: '#10b981', // Emerald 500
+                        accent: '#334155', // Slate 700
+                        light: '#f8fafc', // Slate 50
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar untuk estetika */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased">
+
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-primary tracking-tight">
+                <i class="fa-solid fa-code text-secondary mr-2"></i>Al-Fachrezi
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#filosofi" class="hover:text-secondary transition">Filosofi</a>
+                <a href="#pendatar" class="hover:text-secondary transition">Materi Kapsel</a>
+                <a href="#analisis" class="hover:text-secondary transition">Analisis</a>
+                <a href="#seminar" class="hover:text-secondary transition">Seminar</a>
+            </div>
+            <button class="md:hidden text-slate-600">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-20 bg-primary text-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="inline-block p-3 rounded-full bg-slate-800 mb-4 border border-slate-700">
+                <i class="fa-solid fa-graduation-cap text-secondary text-2xl"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Tugas Kapita Selekta</h1>
+            <h2 class="text-xl md:text-2xl font-semibold text-secondary mb-6">Al-Fachrezi Three Aditya</h2>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto mb-8">
+                Platform digital untuk analisis strategis, pemahaman globalisasi teknologi, dan manajemen seminar akademik.
+            </p>
+            <a href="#analisis" class="inline-flex items-center bg-secondary hover:bg-emerald-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+                Lihat Analisis <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </header>
+
+    <section id="filosofi" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-primary mb-6 border-l-4 border-secondary pl-4">Filosofi Open Source</h2>
+                    <p class="text-slate-600 leading-relaxed mb-4 text-justify">
+                        Open Source bukan sekadar model pengembangan perangkat lunak, melainkan sebuah filosofi tentang transparansi, kolaborasi, dan kebebasan. Dalam konteks akademik dan industri, Open Source memungkinkan akselerasi inovasi karena kode tidak dibatasi oleh hak cipta yang restriktif, melainkan dibuka untuk dikembangkan bersama oleh komunitas global.
+                    </p>
+                    <ul class="space-y-3 mt-6">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <span class="text-slate-700">Transparansi Kode & Keamanan</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <span class="text-slate-700">Kolaborasi Komunitas Tanpa Batas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <span class="text-slate-700">Efisiensi Biaya & Fleksibilitas</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 bg-slate-100 p-8 rounded-xl border border-slate-200">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fa-brands fa-linux text-4xl text-slate-800 mb-2"></i>
+                            <p class="font-medium text-sm">Linux</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fa-brands fa-git-alt text-4xl text-orange-600 mb-2"></i>
+                            <p class="font-medium text-sm">Git</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fa-brands fa-laravel text-4xl text-red-600 mb-2"></i>
+                            <p class="font-medium text-sm">Laravel</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fa-brands fa-python text-4xl text-blue-600 mb-2"></i>
+                            <p class="font-medium text-sm">Python</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pendatar" class="py-20 bg-slate-50 border-y border-slate-200">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-semibold uppercase tracking-wider text-sm">Materi Kapita Selekta</span>
+                <h2 class="text-3xl font-bold text-primary mt-2">10 Kekuatan Pendatar Dunia</h2>
+                <p class="text-slate-500 mt-4">Merujuk pada teori Thomas L. Friedman dalam "The World is Flat"</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-globe text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">1. Runtuhnya Tembok Berlin</h3>
+                    <p class="text-sm text-slate-600">Simbol berakhirnya pemisahan blok dunia, membuka pasar bebas dan standar tunggal.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-brands fa-firefox-browser text-orange-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">2. Netscape (IPO)</h3>
+                    <p class="text-sm text-slate-600">Mempopulerkan browser dan internet untuk publik, menghubungkan semua orang.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-laptop-code text-green-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">3. Workflow Software</h3>
+                    <p class="text-sm text-slate-600">Mesin dapat berbicara dengan mesin lain tanpa campur tangan manusia.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-code-branch text-purple-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">4. Open-Sourcing</h3>
+                    <p class="text-sm text-slate-600">Komunitas berkolaborasi membangun software (contoh: Linux, Wikipedia).</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-handshake text-red-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">5. Outsourcing</h3>
+                    <p class="text-sm text-slate-600">Memindahkan fungsi perusahaan tertentu ke pihak ketiga agar lebih efisien.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-industry text-indigo-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">6. Offshoring</h3>
+                    <p class="text-sm text-slate-600">Memindahkan pabrik/produksi ke negara lain dengan biaya lebih rendah.</p>
+                </div>
+            </div>
+            
+            <div class="mt-16 pt-12 border-t border-slate-200">
+                <h3 class="text-2xl font-bold text-center text-primary mb-8">Materi Tambahan: Era Disrupsi</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="flex gap-4 p-4 bg-white rounded-lg shadow-sm border border-slate-100">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 text-xl">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary text-lg">Revolusi Industri 4.0</h4>
+                            <p class="text-sm text-slate-600 mt-2">Era di mana teknologi siber dan fisik berpadu. Fokus utama pada Otomatisasi, Internet of Things (IoT), Big Data, dan Cloud Computing untuk efisiensi manufaktur.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 bg-white rounded-lg shadow-sm border border-slate-100">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 text-xl">
+                                <i class="fa-solid fa-people-arrows"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary text-lg">Society 5.0</h4>
+                            <p class="text-sm text-slate-600 mt-2">Konsep masyarakat yang berpusat pada manusia (Human-Centric) berbasis teknologi. Menyeimbangkan kemajuan ekonomi dengan penyelesaian masalah sosial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="analisis" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-primary mb-12">Analisis Strategis</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center">
+                        <i class="fa-solid fa-chart-pie text-secondary mr-3"></i>Analisis SWOT
+                    </h3>
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-4 bg-white rounded shadow-sm border-l-4 border-green-500">
+                                <h4 class="font-bold text-slate-800">Strengths</h4>
+                                <p class="text-xs text-slate-500 mt-1">Kekuatan Internal</p>
+                                <ul class="mt-2 text-xs text-slate-600 list-disc list-inside">
+                                    <li>Keahlian Web Dev (Laravel)</li>
+                                    <li>Pemahaman Logika Algoritma</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 bg-white rounded shadow-sm border-l-4 border-red-500">
+                                <h4 class="font-bold text-slate-800">Weaknesses</h4>
+                                <p class="text-xs text-slate-500 mt-1">Kelemahan Internal</p>
+                                <ul class="mt-2 text-xs text-slate-600 list-disc list-inside">
+                                    <li>Manajemen Waktu Proyek</li>
+                                    <li>Public Speaking</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 bg-white rounded shadow-sm border-l-4 border-blue-500">
+                                <h4 class="font-bold text-slate-800">Opportunities</h4>
+                                <p class="text-xs text-slate-500 mt-1">Peluang Eksternal</p>
+                                <ul class="mt-2 text-xs text-slate-600 list-disc list-inside">
+                                    <li>Remote Work Global</li>
+                                    <li>Permintaan AI Engineer</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 bg-white rounded shadow-sm border-l-4 border-yellow-500">
+                                <h4 class="font-bold text-slate-800">Threats</h4>
+                                <p class="text-xs text-slate-500 mt-1">Ancaman Eksternal</p>
+                                <ul class="mt-2 text-xs text-slate-600 list-disc list-inside">
+                                    <li>Automasi AI (Copilot)</li>
+                                    <li>Persaingan Fresh Grad</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center">
+                        <i class="fa-solid fa-shield-halved text-secondary mr-3"></i>Porter's 5 Forces
+                    </h3>
+                    <div class="flex flex-col gap-3">
+                        
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 flex flex-col">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-800 text-sm">1. Persaingan Industri</span>
+                                <span class="text-[10px] font-bold text-red-600 bg-red-100 px-2 py-0.5 rounded">TINGGI</span>
+                            </div>
+                            <p class="text-xs text-slate-600">Sangat ketat dengan banyaknya lulusan IT baru dan bootcamp setiap tahunnya.</p>
+                        </div>
+
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 flex flex-col">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-800 text-sm">2. Ancaman Pendatang Baru</span>
+                                <span class="text-[10px] font-bold text-orange-600 bg-orange-100 px-2 py-0.5 rounded">MENENGAH</span>
+                            </div>
+                            <p class="text-xs text-slate-600">Akses belajar coding mudah (YouTube/Udemy), namun sulit mencapai level expert.</p>
+                        </div>
+
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 flex flex-col">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-800 text-sm">3. Kekuatan Pemasok (Tech)</span>
+                                <span class="text-[10px] font-bold text-green-600 bg-green-100 px-2 py-0.5 rounded">RENDAH</span>
+                            </div>
+                            <p class="text-xs text-slate-600">Ketergantungan rendah karena banyaknya tools Open Source gratis.</p>
+                        </div>
+
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 flex flex-col">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-800 text-sm">4. Kekuatan Pembeli (Klien)</span>
+                                <span class="text-[10px] font-bold text-red-600 bg-red-100 px-2 py-0.5 rounded">TINGGI</span>
+                            </div>
+                            <p class="text-xs text-slate-600">Klien memiliki banyak pilihan developer sehingga bisa menekan harga.</p>
+                        </div>
+
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 flex flex-col">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-800 text-sm">5. Produk Pengganti (AI)</span>
+                                <span class="text-[10px] font-bold text-orange-600 bg-orange-100 px-2 py-0.5 rounded">MENENGAH</span>
+                            </div>
+                            <p class="text-xs text-slate-600">Keberadaan No-Code tools dan AI generation mulai menggantikan koding dasar.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="seminar" class="py-20 bg-primary text-white relative">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Fasilitasi Seminar KP & Skripsi</h2>
+            <p class="text-slate-400 mb-10 max-w-2xl mx-auto">Sistem terintegrasi untuk pendaftaran, penjadwalan, dan pengelolaan berkas seminar Kerja Praktik dan Skripsi mahasiswa.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 hover:border-secondary transition group">
+                    <i class="fa-solid fa-briefcase text-4xl text-secondary mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-bold mb-2">Seminar Kerja Praktik</h3>
+                    <p class="text-slate-400 text-sm mb-6">Daftar seminar KP, upload logbook, dan cek jadwal penguji.</p>
+                    <button onclick="toggleModal('modal-daftar')" class="w-full py-2 bg-slate-700 hover:bg-secondary rounded text-sm font-semibold transition text-white">
+                        Daftar Sekarang
+                    </button>
+                </div>
+
+                <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 hover:border-secondary transition group">
+                    <i class="fa-solid fa-book-open text-4xl text-secondary mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-bold mb-2">Sidang Skripsi</h3>
+                    <p class="text-slate-400 text-sm mb-6">Pengajuan berkas sidang, validasi dosen pembimbing, dan revisi.</p>
+                    <button onclick="toggleModal('modal-jadwal')" class="w-full py-2 bg-slate-700 hover:bg-secondary rounded text-sm font-semibold transition text-white">
+                        Lihat Jadwal
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-daftar" class="fixed inset-0 z-[60] hidden justify-center items-center bg-black/70 backdrop-blur-sm p-4">
+            <div class="bg-white text-slate-800 w-full max-w-md rounded-xl shadow-2xl overflow-hidden animate-fade-in-up">
+                <div class="bg-slate-50 px-6 py-4 border-b flex justify-between items-center">
+                    <h3 class="font-bold text-lg text-primary">Form Pendaftaran Seminar KP</h3>
+                    <button onclick="toggleModal('modal-daftar')" class="text-slate-400 hover:text-red-500"><i class="fa-solid fa-times text-xl"></i></button>
+                </div>
+                <div class="p-6">
+                    <form onsubmit="event.preventDefault(); alert('Data tersimpan! (Simulasi)'); toggleModal('modal-daftar');">
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium text-slate-600 mb-1">Nama Lengkap</label>
+                            <input type="text" class="w-full px-4 py-2 border border-slate-300 rounded focus:ring-2 focus:ring-secondary focus:outline-none" placeholder="Masukkan nama...">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium text-slate-600 mb-1">NIM</label>
+                            <input type="text" class="w-full px-4 py-2 border border-slate-300 rounded focus:ring-2 focus:ring-secondary focus:outline-none" placeholder="Cth: 202231...">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-slate-600 mb-1">Judul KP</label>
+                            <textarea class="w-full px-4 py-2 border border-slate-300 rounded focus:ring-2 focus:ring-secondary focus:outline-none" rows="3" placeholder="Judul laporan..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-secondary hover:bg-emerald-600 text-white font-bold py-2 rounded transition">Kirim Pendaftaran</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-jadwal" class="fixed inset-0 z-[60] hidden justify-center items-center bg-black/70 backdrop-blur-sm p-4">
+            <div class="bg-white text-slate-800 w-full max-w-lg rounded-xl shadow-2xl overflow-hidden animate-fade-in-up">
+                <div class="bg-slate-50 px-6 py-4 border-b flex justify-between items-center">
+                    <h3 class="font-bold text-lg text-primary">Jadwal Sidang Periode Ini</h3>
+                    <button onclick="toggleModal('modal-jadwal')" class="text-slate-400 hover:text-red-500"><i class="fa-solid fa-times text-xl"></i></button>
+                </div>
+                <div class="p-6">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm text-left">
+                            <thead class="text-xs text-slate-500 uppercase bg-slate-50">
+                                <tr>
+                                    <th class="px-4 py-3">Hari/Tgl</th>
+                                    <th class="px-4 py-3">Jam</th>
+                                    <th class="px-4 py-3">Ruang</th>
+                                    <th class="px-4 py-3">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b">
+                                    <td class="px-4 py-3">Senin, 20 Jan</td>
+                                    <td class="px-4 py-3">09:00</td>
+                                    <td class="px-4 py-3">R. Sidang 1</td>
+                                    <td class="px-4 py-3 text-green-600 font-bold">Open</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="px-4 py-3">Rabu, 22 Jan</td>
+                                    <td class="px-4 py-3">13:00</td>
+                                    <td class="px-4 py-3">Lab Komputer</td>
+                                    <td class="px-4 py-3 text-red-600 font-bold">Full</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3">Jumat, 24 Jan</td>
+                                    <td class="px-4 py-3">08:00</td>
+                                    <td class="px-4 py-3">R. Sidang 2</td>
+                                    <td class="px-4 py-3 text-green-600 font-bold">Open</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-4">*Jadwal dapat berubah sewaktu-waktu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleModal(modalID) {
+            const modal = document.getElementById(modalID);
+            const body = document.body;
+            
+            if (modal.classList.contains('hidden')) {
+                
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                
+                body.style.overflow = 'hidden';
+            } else {
+                
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+                
+                body.style.overflow = 'auto';
+            }
+        }
+
+        
+        window.onclick = function(event) {
+            const modalDaftar = document.getElementById('modal-daftar');
+            const modalJadwal = document.getElementById('modal-jadwal');
+            if (event.target == modalDaftar) {
+                toggleModal('modal-daftar');
+            }
+            if (event.target == modalJadwal) {
+                toggleModal('modal-jadwal');
+            }
+        }
+    </script>
+
+</body>
+</html
